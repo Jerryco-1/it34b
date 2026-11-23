@@ -6,6 +6,8 @@
     <title>Welcome Manager</title>
 </head>
 <body>
-    
-</body>
+    <nav>
+        <a href="../../auth/signout.php">Sign Out</a>
+    </nav>
+</body> 
 </html>
